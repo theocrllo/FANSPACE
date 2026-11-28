@@ -1,4 +1,7 @@
 /* PNL commun - variables */
+html{
+    scroll-behavior: smooth;
+}
 
 :root {
     --background: #040710;
